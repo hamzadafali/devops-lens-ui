@@ -1,0 +1,10 @@
+@if (store.toast(); as toast) {
+  <div
+    class="fixed bottom-6 right-6 rounded-xl border border-slate-700/80 bg-slate-900/90 px-4 py-3 text-sm text-slate-100 shadow-[0_10px_30px_rgba(15,23,42,0.65)] transition-opacity duration-300"
+    [class.opacity-0]="!toast.visible"
+    [class.opacity-100]="toast.visible"
+  >
+    <span class="text-slate-400">HTTP Status</span>
+    <span class="ml-2 font-semibold text-cyan-200">{{ toast.status }}</span>
+  </div>
+}
